@@ -247,11 +247,9 @@ formal section. A known matter, completed hearing, confirmed litigation
 position, confirmed outline or general drafting permission does not waive it.
 R2's explicit draft-first exception does not waive structure or section
 confirmation. Reuse the existing conclusions table, evidence map, legal/case
-research, strategy and confirmation records. During final assembly, allow only
-non-substantive changes to confirmed sections (such as numbering, transitions
-and equivalent wording). If facts, core law, reasoning or conclusion changes,
-reconfirm the affected section; unaffected sections do not need repeated
-approval. Do not add an advocacy approval ledger, duplicate workflow or
+research, strategy and confirmation records. Apply R2's whole-document assembly rules
+for non-substantive edits and reconfirm the affected section where required by
+R2 or A-Q3. Do not add an advocacy approval ledger, duplicate workflow or
 parallel confirmation gate. Do not assemble or deliver the full text before
 every section is confirmed.
 

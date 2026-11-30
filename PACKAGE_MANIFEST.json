@@ -14,7 +14,7 @@
     "payload": {
       "skill_count": 15,
       "file_count": 143,
-      "tree_sha256": "129c6c01023f1e350ce32bce34a9cf998e0e2ce5ac6dc333c724415b77b80cbb"
+      "tree_sha256": "63563bdbc20207da10608e5361e8a772450c3432d4ad06cc8d8c49b47798a6a5"
     }
   },
   "file_count": 225,
@@ -34,8 +34,8 @@
     {
       "mode": "0644",
       "path": "CHANGELOG.md",
-      "sha256": "b13ab4ad3cf266fcc1408020d4b9242e02272523ef50c7087ceee8ca9795d138",
-      "size": 25343
+      "sha256": "94e11eddc7e37bae3aa9b5a046f44bae768adf5de163f89b9610676d519823d9",
+      "size": 25542
     },
     {
       "mode": "0644",
@@ -58,8 +58,8 @@
     {
       "mode": "0644",
       "path": "README.md",
-      "sha256": "148e9ddcdd3fd28c64efa058e7e6c6f5421c53cc5daf8438c820acdb0e02e0e3",
-      "size": 4056
+      "sha256": "e7fc00f115b468504629afa38446d34421965c2c8df015b10bd450ecd09704a6",
+      "size": 4223
     },
     {
       "mode": "0644",
@@ -322,7 +322,7 @@
     {
       "mode": "0644",
       "path": "legalos.manifest.json",
-      "sha256": "51d4aef37a971cb7d57babf7116ce20989e109d600aa880791628546dd3f2b71",
+      "sha256": "e91e9bb2f0f2b8c6ef2629603bf6a767f29c9fdd7a09514ccc8b8df74fcec14a",
       "size": 9746
     },
     {
@@ -976,8 +976,8 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/references/advocacy-drafting-rules.md",
-      "sha256": "94f28836b1ad2bb7f3788349912345e2643a279ed7c395eb3f1fcb07fdac1039",
-      "size": 15523
+      "sha256": "5bcd80b2df122773e4b8325bbeee707a45b85ba90979beb09209d47560ff5972",
+      "size": 15382
     },
     {
       "mode": "0644",
@@ -994,14 +994,14 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/references/pleading-drafting-rules.md",
-      "sha256": "7bcf35a53ab88533ce2fb3dacea91e25345788e0018dea4f801a91b4e8f336e7",
-      "size": 25263
+      "sha256": "1146c8fa4b61cca0efa6cd2924229393451fbc2725f65fb244aa43d46e8f0fdd",
+      "size": 26304
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/references/pleading-quality-gate.md",
-      "sha256": "e1619d6d6975b2b02b0d13f3c5fdaa4ca7ab327b758e1c3f24947b059a13b9e2",
-      "size": 10622
+      "sha256": "8e446af34292b7ed1164bb47ca7b36061aa2351008c43ab643e71321298618f7",
+      "size": 10866
     },
     {
       "mode": "0644",
