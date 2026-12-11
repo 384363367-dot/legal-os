@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "github_main_commit": "38c10eb27ee6fcb87f3ab0c57af9285d28828d91",
+    "github_main_commit": "b744f57e7f1c14948524703d849a446bcaa490c8",
     "official_asf_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "original_banner_git_blob": "16a43b80e86098b387a285c4afac46d7d1b47cdb"
   },
@@ -14,7 +14,7 @@
     "payload": {
       "skill_count": 15,
       "file_count": 143,
-      "tree_sha256": "bc9c1a8565374284edbd5a16d17a76d1cf5a3c31f64b8a400329b5fb06705a49"
+      "tree_sha256": "502fe0c57415a7e8122979d6ae47615b0e72f944fa8fb6e393419b1c18715957"
     }
   },
   "file_count": 228,
@@ -34,8 +34,8 @@
     {
       "mode": "0644",
       "path": "CHANGELOG.md",
-      "sha256": "129a3c8cdb039e1111aff3fcc11a66b10dfb066287a7a43682553a599350a337",
-      "size": 26442
+      "sha256": "192398de05e279247b190f7198372489391a92a552c1d743fa7e19c98913a403",
+      "size": 27823
     },
     {
       "mode": "0644",
@@ -58,8 +58,8 @@
     {
       "mode": "0644",
       "path": "README.md",
-      "sha256": "0428460a54a0faae09662dd53d317848d0f63dbedff598c9bcf21f0354df73fb",
-      "size": 4098
+      "sha256": "cc2b254d4d093473df595b626441b9ba67afd617f49d42099cf8b35f3dd54f10",
+      "size": 4224
     },
     {
       "mode": "0644",
@@ -208,14 +208,14 @@
     {
       "mode": "0644",
       "path": "docs/releases/v0.8.13/RELEASE_NOTES_v0.8.13.md",
-      "sha256": "35a3d76f1eaab9f63d484212f258f35f7aaa92c98688faf5a6b914c56fd6fc77",
-      "size": 2629
+      "sha256": "a79e85baea2c5b0228c478cb3213c5ed8363b4e68ee8e481b3081072d8acc6b4",
+      "size": 4450
     },
     {
       "mode": "0644",
       "path": "docs/releases/v0.8.13/TEST_REPORT_v0.8.13.md",
-      "sha256": "35cc5b5627b88040869161476fd48f508d49f4c7b87bb3b77710f50c87cb29eb",
-      "size": 2699
+      "sha256": "7eddfcc9fcfb6f58a819d96bb6f98746b4f8107e2c569cfb0f0761fc24fd22a7",
+      "size": 3141
     },
     {
       "mode": "0644",
@@ -334,7 +334,7 @@
     {
       "mode": "0644",
       "path": "legalos.manifest.json",
-      "sha256": "8b8400dee65534c5cdb40702be0197048a70e7c61f8b5fc7fbd28335289c92a8",
+      "sha256": "3d161b2088745e91232eb9d08a1e5c8c8a537969e480d575a6fddaf85521be03",
       "size": 9749
     },
     {
@@ -688,8 +688,8 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-contract/SKILL.md",
-      "sha256": "ea07a013f627c6fdb6bba919ee73345a0cfde0420e4b7aebdce713d6db154a84",
-      "size": 11821
+      "sha256": "f0a823fc10679c2edb967b51de0dda5b842f8e9de8600ef25ee88d887e9d19eb",
+      "size": 12553
     },
     {
       "mode": "0644",
@@ -706,8 +706,8 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-contract/references/redline-quality.md",
-      "sha256": "71b15f8844f1c0293952b526d48c74783b2d775b0e96102489c4c0cc861b96ab",
-      "size": 3742
+      "sha256": "cdc8610890ef9e4fa12ac5fdd3f36fa740a382935377b8b261a8710011fe369a",
+      "size": 4056
     },
     {
       "mode": "0644",
@@ -748,8 +748,8 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-contract/scripts/minimal_redline.py",
-      "sha256": "78a0d25325299bdec0d7e6e07e533305f9bfc2afd6159752ad062b7703be3797",
-      "size": 11751
+      "sha256": "c3fcd6cae16e5d6356f6613499388be3ab31922bcb14db7c5e2c17ca593532c5",
+      "size": 12957
     },
     {
       "mode": "0644",
@@ -778,8 +778,8 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-contract/tests/test_contract_minimal_redline.py",
-      "sha256": "29119909d93a3406e88daa7efc1519423d79d27bcd8da4ef1e79adf84c0259d8",
-      "size": 10500
+      "sha256": "01eafbc969b255edfcce9a5d933f172f45aa82b1dd1020eab84ad91b5990e410",
+      "size": 12084
     },
     {
       "mode": "0644",
@@ -808,38 +808,38 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-correspondence/assets/templates/催款及履约通知函_标准模板.docx",
-      "sha256": "de997e070cc11075b91a0d2ad9e9d86a4b8d5e8a5df82ba9b1bd1bda16826748",
-      "size": 38107
+      "sha256": "6e0b5db4eab7158078e55dee892b756a1b46c48760aa84f32080bbd79c577475",
+      "size": 38197
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-correspondence/assets/templates/回复函_标准模板.docx",
-      "sha256": "17a09a97cf6c7fdfd1a213dc2c8a47695cab68dcc3434a1a186e079bda0cd7e4",
-      "size": 38071
+      "sha256": "917088bc0332b400545ebe93da390a3185ff2dd4e02df4595ff8626812ceeffa",
+      "size": 38161
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-correspondence/assets/templates/律师函_标准模板.docx",
-      "sha256": "c3edbd74372ca9ae39b320a4a93e9a4e2b0067d91a859e2f1792f10c92947da6",
-      "size": 38051
+      "sha256": "3bef6d7ded754fa167d55624e0d59498216117c34711d54349b88b205fbd6e79",
+      "size": 38141
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-correspondence/assets/templates/情况说明_标准模板.docx",
-      "sha256": "94935ffe593d28914027262691e588e1d9ede37e76dbd38578c42abbfcb67a76",
-      "size": 38083
+      "sha256": "bfdd3afdcab28efcdccad77f2aa95547bf0f64bbb2278a2446d5131ad212a299",
+      "size": 38174
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-correspondence/assets/templates/正式函件标准格式说明.docx",
-      "sha256": "1d6d8dc5c8333c3ea5f88dfac36fc94c6352ef278407a738c0c00c98e58122cb",
-      "size": 38251
+      "sha256": "3da4aa333eab27a9ff7c52fc588dd031dfff9defa6d4acfbad1f08fdc51eb34e",
+      "size": 38624
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-correspondence/references/correspondence-quality-gate.md",
-      "sha256": "d9b9275170e757026aa23381d8707aaf9c4dcc3fba896aef8a56a31face61972",
-      "size": 1730
+      "sha256": "a62165fcf626a00a92a15cce293128a3bb1349feb889a0cf761659c64ab710b1",
+      "size": 2230
     },
     {
       "mode": "0644",
@@ -910,8 +910,8 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/SKILL.md",
-      "sha256": "1ea1627e76c95401a2f66f689adc46145057b698213bc2763162c117c58e5d6c",
-      "size": 13803
+      "sha256": "0bdc65f67ad6e0c5bf2b683da7969f85db7a7e45028c7322e040741688a18042",
+      "size": 15130
     },
     {
       "mode": "0644",
@@ -922,44 +922,44 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/assets/templates/仲裁申请书_标准模板.docx",
-      "sha256": "f8c81f20ac45866f3c81a1d4be4f0b5c8fcdafccbef5c4190eb1df1fe28bb94b",
-      "size": 37881
+      "sha256": "2a7e9339a599b1bedfca953e0445fd5a305a0e3b2c867142c1fe9eab290d7e4f",
+      "size": 24738
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/assets/templates/仲裁答辩书_标准模板.docx",
-      "sha256": "701e8d84b0747cb3946b5a0245ca375dcb9d4136fb45a01671766819fef55ee5",
-      "size": 37867
+      "sha256": "f0dbd8a2fd6092a186cbe0a60e8a752471a4e7e97f8343921aa75db5bdf3820b",
+      "size": 25124
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/assets/templates/劳动人事争议仲裁申请书_标准模板.docx",
-      "sha256": "206b90c765c04b16469357287ccbc0c8cce7a0c78293d65124eff7e1765c05ca",
-      "size": 37793
+      "sha256": "8e9e70b868a2d16e5b86a272effac9fe82758e3160c1e349e6521d4445f1beeb",
+      "size": 25099
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/assets/templates/劳动人事争议仲裁答辩状_标准模板.docx",
-      "sha256": "9ae6de289cadafb68dfacf090baa7183ab74ee9079e6d0fe1c38813185bcc4c5",
-      "size": 38012
+      "sha256": "76301be6356faa0f261af64ece1bb8ead651a262592fec6898040359e4087e1b",
+      "size": 25342
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/assets/templates/民事答辩状_标准模板.docx",
-      "sha256": "d96c7c58d5a058a6aa1375208d82284ad5c65ff2480d13ceaacd86fd67d43436",
-      "size": 37890
+      "sha256": "822369ab409bda73b7a75d29869fe4e71faf027b983f1a693b2e625de7aeac2d",
+      "size": 25143
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/assets/templates/民事起诉状_标准模板.docx",
-      "sha256": "deaa1734fbbd4ae990f4da9ba3574e92954d8b12dcd48884cf753fbd0b8586e7",
-      "size": 37900
+      "sha256": "12a5a9ebdc1eec875ae767f5682b1c7d47401ee6a7e4b2dd12cec3066641f796",
+      "size": 25180
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/assets/templates/法律文书标准格式说明.docx",
-      "sha256": "68b1483d17250e4f8e0d07574f462efef39dbf7716dfb3a7546f208a23232e9d",
-      "size": 37903
+      "sha256": "d8c116a5c2ba22f9a5b528dd006d73afc4531a7eb6e52c320d94ecdebfaccf12",
+      "size": 24894
     },
     {
       "mode": "0644",
@@ -988,8 +988,8 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/references/advocacy-drafting-rules.md",
-      "sha256": "710900408ec7c07a0d6a6b31709a2d9fa852c8ff954414fa37544757211469b2",
-      "size": 15415
+      "sha256": "83ed2668abd57b29600b5b9c8d274502b791ff5e56e81b793d2a9ce1fb7955c2",
+      "size": 15283
     },
     {
       "mode": "0644",
@@ -1006,20 +1006,20 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/references/pleading-drafting-rules.md",
-      "sha256": "049ff7766e6f49a076685a7724072354b492324014d04199c09bd1a88207bb4c",
-      "size": 25264
+      "sha256": "252b2c5224b1fc4d8a92fdebeb12c6249f9df1aec204960579aa525e053b4280",
+      "size": 26906
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/references/pleading-quality-gate.md",
-      "sha256": "7d61f5eba49cb9ec9cd7d9fea411f05ff91de168e749c19e95545ad3564c35b9",
-      "size": 10954
+      "sha256": "8d8d1998638dc6fc2999e371ce2dbe8f5931951e74e9e797067a0dc3a1e1eb29",
+      "size": 11790
     },
     {
       "mode": "0644",
       "path": "skills/legal-os-litigation/references/workspace-contract.md",
-      "sha256": "d561f7a05bdce714667b76c052f8fc34422a935eed8625fbe5253f822684f39d",
-      "size": 5051
+      "sha256": "61a0c8d3b69dfd4069e33b99ab44fe78eaae319ed5e0e662a01a84bd56a3a9e3",
+      "size": 5060
     },
     {
       "mode": "0644",
@@ -1090,8 +1090,8 @@
     {
       "mode": "0644",
       "path": "skills/legal-os-template-runtime/references/template-catalog.json",
-      "sha256": "4a76aae00a69d2c9f0c3b72216f2d7492cd61511cb6c795f3f6bde6a1f8d58ef",
-      "size": 13861
+      "sha256": "290e5d3523f82df29914aa20b61ac9437f81eaac869d5ed1d0d79abd626bd207",
+      "size": 14161
     },
     {
       "mode": "0644",
@@ -1372,8 +1372,8 @@
     {
       "mode": "0644",
       "path": "tests/test_v0813_public_format.py",
-      "sha256": "05aba2a6fa4a418688e408e48cb388b015c879caff303f2f726825348481ddb7",
-      "size": 9067
+      "sha256": "ae37471e0308b0a53178fd217bc950e584cc715ef727291d87cac5ec979e0e74",
+      "size": 11280
     },
     {
       "mode": "0644",
