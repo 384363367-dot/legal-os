@@ -28,7 +28,7 @@ Do not ask the user to repeat information already present in the files.
 3. Choose the smallest action: convert, merge, split, print, clean metadata, redact a public copy, index or archive.
 4. Preserve text, numbering, tables, headers/footers, page order, images, comments and tracked changes unless an authorized task explicitly changes them. After any format conversion, compare the derived file against the source for these preserved elements before downstream editing; conversion success alone is not fidelity proof. For `.doc` → `.docx`, specifically verify key body text, tables, comments and existing tracked-change state against the `.doc` source or its reliable source-view/parse. Any unexplained loss or change is a hard stop.
 5. Mark file status: `SOURCE`, `WORKING`, `DERIVED`, `CLEAN`, `SUBMISSION`, or `ARCHIVED`.
-6. For a legal DOCX, treat the DOCX itself as the formal delivery artifact. Check content, OOXML/structure, text, tables, numbering, headers/footers, tracked changes, comments, font and paragraph properties, and preservation of unchanged content.
+6. For a legal DOCX, treat the editable DOCX as the delivery artifact and apply the shared Office source policy. Preserve the applicable source-to-derived fidelity checks for conversions.
 7. Generate a manifest with filenames, source relationships, processing notes, hashes when available, QC status and archive boundary.
 8. When generating the standard delivery checklist or version index, use `legal-os-template-runtime` to resolve and hash-check the registered template. Preserve the table and version-control structure while adding rows as needed; stop with `TEMPLATE_REQUIRED` if no approved template resolves.
 

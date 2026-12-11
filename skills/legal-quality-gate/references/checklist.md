@@ -40,7 +40,7 @@
 
 ## 5. Format Gate
 
-- Word/PDF/Excel/table deliverables are complete, readable, and suitable for their stated use. For legal DOCX and ordinary Excel, verify the editable source structure, content, format properties, formulas and errors as applicable. Apply the shared runtime-aware visual mode: when `final` is active or a `conditional` trigger fires, complete and record one proportionate visual QA pass; if the runtime cannot perform it, record `ENVIRONMENT_LIMITATION` and do not treat that alone as a source-file defect.
+- Word/PDF/Excel/table deliverables are complete, readable, and suitable for their stated use. For legal DOCX, default to confirming that the file opens and is readable, is complete, and correctly reflects the requested edits and their direct impact; perform detailed structure checks only when requested or when a specific issue is found. For ordinary Excel, verify the editable workbook structure, content, formulas and errors as applicable. Apply the shared visual mode; preview DOCX only when requested or when a concrete visual issue needs confirmation. If the runtime cannot perform a needed preview, record `ENVIRONMENT_LIMITATION` and do not treat that alone as a source-file defect.
 - Titles, numbering, fonts, spacing, tables, signatures, dates, and page numbers are coherent.
 - Evidence catalogs use the correct simple or complex table according to task needs.
 - Final external versions do not include comments, tracked-change debris, internal notes, or unverified placeholders.

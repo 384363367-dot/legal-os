@@ -16,6 +16,8 @@ For a claimant's initial complaint, arbitration application, payment-order appli
 
 A conditional-language match triggers `REVIEW_REQUIRED`, not automatic deletion or automatic failure. Remove unsupported or unnecessary text from the external artifact and preserve useful analysis in the correct internal artifact.
 
+Record the template resolver outcome and verify the applicable format under the Template and format rule in `SKILL.md`. For Format A, check the `未登记模板` marker and required appearance. Apply the shared Office source policy for the depth of DOCX checks. Substantive review and external authorization apply to every output.
+
 ## Advocacy-specific integrated review (A-Q1–A-Q4 and ART)
 
 When the artifact-function trigger in `legal-os-litigation/SKILL.md` selects an

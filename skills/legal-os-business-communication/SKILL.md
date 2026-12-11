@@ -11,7 +11,7 @@ When the wording is intended for a counterparty or opponent, apply the public [e
 
 ## Office source policy
 
-For a standard DOCX communication artifact, apply [the shared Office source policy](../legal-os-unified-intake/references/office-source-policy.md) before loading any helper. Source structure and format properties are primary; visual QA follows the shared runtime-aware `off` / `conditional` / `final` policy rather than a blanket render default.
+For a standard DOCX communication artifact, apply [the shared Office source policy](../legal-os-unified-intake/references/office-source-policy.md) before loading any helper. Use its default light check; preview only when the user asks or a specific visual issue needs confirmation. Keep approved-template checks in force.
 
 ## Intake
 
@@ -53,7 +53,7 @@ Add only necessary auxiliaries:
 6. For external wording, check that the message does not volunteer an unraised defence, nonessential legal route, evidence reserve, negotiation floor, or fallback option; retain a necessary response when an actual issue, legal/procedural duty, or truthful non-contradiction requires it.
 7. Match the channel: short and copyable for WeChat; subject/paragraph/action structure for email; opening goal, known facts, safe confirmations, and hold points for calls; issue/impact/options/recommendation/owner for internal notes.
 8. Preserve a version and evidence/attachment trail when the communication matters.
-9. When the requested deliverable is a standard DOCX communication artifact rather than copyable plain text, use `legal-os-template-runtime` to resolve and hash-check the channel template. Preserve its fixed shell while expanding the body for the actual audience and issue; stop with `TEMPLATE_REQUIRED` instead of creating an unrelated layout. Check the resulting DOCX source structure, content and format properties.
+9. When the requested deliverable is a standard DOCX communication artifact rather than copyable plain text, use `legal-os-template-runtime` to resolve and hash-check the channel template. Preserve its fixed shell while expanding the body for the actual audience and issue; stop with `TEMPLATE_REQUIRED` instead of creating an unrelated layout. Check the resulting DOCX under the shared Office source policy.
 
 ## Hard stops
 

@@ -12,12 +12,10 @@ gate. Read it when `document_variant` is one of:
 
 The selector is a routing and drafting label, not a template approval. Continue
 to classify `procedure_type`, `pleading_role`, `pleading_stage`, scope and
-delivery intent under R1/R8. Formal-file generation still requires one exact
-approved procedure-specific template; a missing advocacy template remains
-`TEMPLATE_REQUIRED`.
-That status holds formal-file generation only; source-grounded analysis and a
-clearly labelled text working draft may proceed under R2 and the workspace
-contract while template approval is unresolved.
+delivery intent under R1/R8. Apply the litigation Skill's template and format
+rule to the formal file. Where that rule holds formal-file generation,
+source-grounded analysis and a clearly labelled text working draft may proceed
+under R2 and the workspace contract.
 
 ## Core position and boundaries
 
