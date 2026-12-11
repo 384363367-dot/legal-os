@@ -42,7 +42,10 @@ class V070GovernanceTests(unittest.TestCase):
         self.assertIn("legal-os-banner.png", changelog)
 
     def test_release_documents_disclose_governance_repairs(self):
-        for filename in ("UPGRADE_REPORT_v0.7.0.md", "RELEASE_NOTES_v0.7.0.md"):
+        for filename in (
+            "docs/releases/v0.7.0/UPGRADE_REPORT_v0.7.0.md",
+            "docs/releases/v0.7.0/RELEASE_NOTES_v0.7.0.md",
+        ):
             with self.subTest(filename=filename):
                 text = (ROOT / filename).read_text(encoding="utf-8")
                 self.assertIn("LICENSE", text)

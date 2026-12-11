@@ -29,7 +29,7 @@
 - 公开 banner 仅剥除 23,597 字节的非像素 C2PA/JUMBF `caBX` 元数据块；PNG 结构和 CRC 通过检查，解码后的 RGB 像素逐字节一致。
 - 移除长期活动的公开候选清单及其等待审批引用；历史候选记录留在 Git 历史，Skill/模板成熟度标签保持原状。
 
-说明见 [`RELEASE_NOTES_v0.8.6.md`](RELEASE_NOTES_v0.8.6.md)，验证见 [`TEST_REPORT_v0.8.6.md`](TEST_REPORT_v0.8.6.md)。
+说明见 [`RELEASE_NOTES_v0.8.6.md`](docs/releases/v0.8.6/RELEASE_NOTES_v0.8.6.md)，验证见 [`TEST_REPORT_v0.8.6.md`](docs/releases/v0.8.6/TEST_REPORT_v0.8.6.md)。
 
 ## [v0.8.5] - 2026-10-20
 
@@ -40,7 +40,7 @@
 - 司法部详情页未显示效力状态时明确返回“未标注”；只有当前法规集合搜索结果确认的状态可用于现行有效结论。
 - 保持现有 Skill、路由、模板、依赖与公开数据边界不变。
 
-说明见 [`RELEASE_NOTES_v0.8.5.md`](RELEASE_NOTES_v0.8.5.md)，本版本实际验证见 [`TEST_REPORT_v0.8.5.md`](TEST_REPORT_v0.8.5.md)。
+说明见 [`RELEASE_NOTES_v0.8.5.md`](docs/releases/v0.8.5/RELEASE_NOTES_v0.8.5.md)，本版本实际验证见 [`TEST_REPORT_v0.8.5.md`](docs/releases/v0.8.5/TEST_REPORT_v0.8.5.md)。
 
 ## [v0.8.4] - 2026-10-19
 
@@ -52,7 +52,7 @@
 - 条文搜索分别统计编号条文与题注/前言，详情再次核对请求状态；偏移量针对远端候选位置，终页不提供虚假续查标记。
 - 不复制第三方爬虫实现或测试，不增加依赖、Skill、路由或模板；保留 `cn-law-hub` 兼容定位和其他 Skill 内容。
 
-说明见 [`RELEASE_NOTES_v0.8.4.md`](RELEASE_NOTES_v0.8.4.md)，本版本实际验证见 [`TEST_REPORT_v0.8.4.md`](TEST_REPORT_v0.8.4.md)。
+说明见 [`RELEASE_NOTES_v0.8.4.md`](docs/releases/v0.8.4/RELEASE_NOTES_v0.8.4.md)，本版本实际验证见 [`TEST_REPORT_v0.8.4.md`](docs/releases/v0.8.4/TEST_REPORT_v0.8.4.md)。
 
 ## [v0.8.3] - 2026-10-19
 
@@ -61,7 +61,7 @@
 - 适用的诉讼及重大权利主张函件先以正常对话完成材料、请求/抗辩、证据和策略分析并确认实质路线，再按现有模板和质量门正式起草；第一阶段不生成正式文书或 Word 证据目录。普通咨询及非实质修改不强制重确认；局部材料缺口只影响相关事项，未核实到期事实时不推定逾期起算。
 - 不新增 Skill、路由、模板或依赖。两阶段规则的回归覆盖为静态文本检查，不证明真实模型行为或法律实务结果；反诉、上诉等文件仍受现有模板能力及 `TEMPLATE_REQUIRED` 约束。
 
-版本说明见 [`RELEASE_NOTES_v0.8.3.md`](RELEASE_NOTES_v0.8.3.md)，验证记录见 [`TEST_REPORT_v0.8.3.md`](TEST_REPORT_v0.8.3.md)。
+版本说明见 [`RELEASE_NOTES_v0.8.3.md`](docs/releases/v0.8.3/RELEASE_NOTES_v0.8.3.md)，验证记录见 [`TEST_REPORT_v0.8.3.md`](docs/releases/v0.8.3/TEST_REPORT_v0.8.3.md)。
 
 ## [v0.8.2] - 2026-09-24
 
@@ -71,7 +71,7 @@
 - 保留影响结论成立的实体事实和法律上必要的程序日期；规则继续由共享的 external-expression canonical reference 统一承载。
 - 扩展现有静态回归测试，确认历史版本标签和内部过程标签在全部成品位置均被拦截，并确认不再保留旧的正式用途例外。
 
-验证结果见 [`TEST_REPORT_v0.8.2.md`](TEST_REPORT_v0.8.2.md)；版本范围见 [`RELEASE_NOTES_v0.8.2.md`](RELEASE_NOTES_v0.8.2.md)。
+验证结果见 [`TEST_REPORT_v0.8.2.md`](docs/releases/v0.8.2/TEST_REPORT_v0.8.2.md)；版本范围见 [`RELEASE_NOTES_v0.8.2.md`](docs/releases/v0.8.2/RELEASE_NOTES_v0.8.2.md)。
 发布 Tag：`v0.8.2`。
 
 ## [v0.8.1] - 2026-09-23
@@ -83,7 +83,7 @@
 - 领导风险方案报告与中文信息图交付规则更明确，重点前置、阶段按需使用、中文文字保持可校验。
 - 回归测试覆盖重复风险唯一归位、简短承接、合同 no-redline、标题及文件包装、中文图片文字和证据升级边界。
 
-验证结果见 [`TEST_REPORT_v0.8.1.md`](TEST_REPORT_v0.8.1.md)；版本范围见 [`RELEASE_NOTES_v0.8.1.md`](RELEASE_NOTES_v0.8.1.md)。
+验证结果见 [`TEST_REPORT_v0.8.1.md`](docs/releases/v0.8.1/TEST_REPORT_v0.8.1.md)；版本范围见 [`RELEASE_NOTES_v0.8.1.md`](docs/releases/v0.8.1/RELEASE_NOTES_v0.8.1.md)。
 发布 Tag：`v0.8.1`。
 
 ## [v0.8.0] - 2026-09-03
@@ -107,7 +107,7 @@
 
 ### 发布前验证
 
-- 公开表面、仓库结构、路由、模板包/哈希、公开边界、标准库运行时和全仓测试均在本地发布前门中验证；详细命令与未执行的在线访问项见 [`TEST_REPORT_v0.8.0.md`](TEST_REPORT_v0.8.0.md)。
+- 公开表面、仓库结构、路由、模板包/哈希、公开边界、标准库运行时和全仓测试均在本地发布前门中验证；详细命令与未执行的在线访问项见 [`TEST_REPORT_v0.8.0.md`](docs/releases/v0.8.0/TEST_REPORT_v0.8.0.md)。
 
 ### 发布状态
 
@@ -136,7 +136,7 @@
 
 ### 验证
 
-- 公开边界、公开表面、manifest、路由和全仓合成测试均通过；详细命令和结果见 [`TEST_REPORT_v0.8.0.md`](TEST_REPORT_v0.8.0.md)。
+- 公开边界、公开表面、manifest、路由和全仓合成测试均通过；详细命令和结果见 [`TEST_REPORT_v0.8.0.md`](docs/releases/v0.8.0/TEST_REPORT_v0.8.0.md)。
 
 ## [v0.7.0] - 2026-08-24
 
