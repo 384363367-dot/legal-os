@@ -42,6 +42,7 @@ class OfficeSourcePolicyTests(unittest.TestCase):
             "用户选定的本机预览或渲染方式",
         ]
         self.assertEqual([token for token in required if token not in text], [])
+
     def test_no_downstream_default_render_override_in_skill_entrypoints(self) -> None:
         targets = [
             "legal-os-unified-intake/SKILL.md",
