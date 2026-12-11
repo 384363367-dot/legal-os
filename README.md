@@ -89,7 +89,7 @@ Legal OS Skills 可安装到 Codex：
 ## 文档
 
 - [能力矩阵](docs/capability-matrix.md) · [系统架构](docs/architecture.md) · [`install.sh`](install.sh)
-- [使用说明与贡献方式](CONTRIBUTING.md) · [版本记录](CHANGELOG.md) · [许可证](LICENSE)
+- [使用说明与贡献方式](CONTRIBUTING.md) · [版本记录](CHANGELOG.md) · [历史版本与报告](docs/releases/) · [许可证](LICENSE)
 - [公开首页与版本文案规则](docs/public-homepage-and-release-rules.md)
 
 Legal OS 的公开适配参考了 [`cn-law-hub`](https://github.com/ZongziForu/cn-law-hub) 分享的实践；本项目独立维护，不代表双方存在隶属或官方合作关系。

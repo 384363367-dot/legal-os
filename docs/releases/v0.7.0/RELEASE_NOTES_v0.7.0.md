@@ -27,7 +27,7 @@ v0.7.0 upgrades Legal OS from a case-search-plus-external-current-law boundary i
 
 ## Verification state
 
-Local deterministic checks pass in an isolated Python 3.12 environment, including repository validation, dependency consistency and 93 repository-wide pytest tests (plus 5 passing subtests). PR #17 also passed the repository CI and CodeQL checks on the uploaded commits before merge. See `TEST_REPORT_v0.7.0.md` for the exact test scope.
+Local deterministic checks pass in an isolated Python 3.12 environment, including repository validation, dependency consistency and 93 repository-wide pytest tests (plus 5 passing subtests). PR #17 also passed the repository CI and CodeQL checks on the uploaded commits before merge. See `docs/releases/v0.7.0/TEST_REPORT_v0.7.0.md` for the exact test scope.
 
 ## Release status
 
