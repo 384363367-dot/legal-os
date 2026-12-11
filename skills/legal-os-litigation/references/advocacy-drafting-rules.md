@@ -12,10 +12,10 @@ gate. Read it when `document_variant` is one of:
 
 The selector is a routing and drafting label, not a template approval. Continue
 to classify `procedure_type`, `pleading_role`, `pleading_stage`, scope and
-delivery intent under R1/R8. Apply the litigation Skill's template and format
-rule to the formal file. Where that rule holds formal-file generation,
-source-grounded analysis and a clearly labelled text working draft may proceed
-under R2 and the workspace contract.
+delivery intent under R1/R8. The formal file follows the Template and format
+rule in `SKILL.md`; this supplement adds no template requirement of its own.
+Template status never changes A01–A12, the R2 section confirmations, the A-Q/ART
+review or the release authorization.
 
 ## Core position and boundaries
 
@@ -245,11 +245,9 @@ formal section. A known matter, completed hearing, confirmed litigation
 position, confirmed outline or general drafting permission does not waive it.
 R2's explicit draft-first exception does not waive structure or section
 confirmation. Reuse the existing conclusions table, evidence map, legal/case
-research, strategy and confirmation records. During final assembly, allow only
-non-substantive changes to confirmed sections (such as numbering, transitions
-and equivalent wording). If facts, core law, reasoning or conclusion changes,
-reconfirm the affected section; unaffected sections do not need repeated
-approval. Do not add an advocacy approval ledger, duplicate workflow or
+research, strategy and confirmation records. Apply R2's whole-document assembly rules
+for non-substantive edits and reconfirm the affected section where required by
+R2 or A-Q3. Do not add an advocacy approval ledger, duplicate workflow or
 parallel confirmation gate. Do not assemble or deliver the full text before
 every section is confirmed.
 

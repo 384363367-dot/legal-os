@@ -20,9 +20,9 @@
       "paired_document_type": "evidence-catalog",
       "skill": "legal-os-litigation",
       "relative_path": "assets/templates/民事起诉状_标准模板.docx",
-      "sha256": "deaa1734fbbd4ae990f4da9ba3574e92954d8b12dcd48884cf753fbd0b8586e7",
+      "sha256": "12a5a9ebdc1eec875ae767f5682b1c7d47401ee6a7e4b2dd12cec3066641f796",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312",
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt",
       "approval_state": "approved",
       "approval_basis": "User-authorized litigation template update, 2026-11-17"
     },
@@ -35,9 +35,9 @@
       "paired_document_type": "evidence-catalog",
       "skill": "legal-os-litigation",
       "relative_path": "assets/templates/民事答辩状_标准模板.docx",
-      "sha256": "d96c7c58d5a058a6aa1375208d82284ad5c65ff2480d13ceaacd86fd67d43436",
+      "sha256": "822369ab409bda73b7a75d29869fe4e71faf027b983f1a693b2e625de7aeac2d",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312",
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt",
       "approval_state": "approved",
       "approval_basis": "User-authorized litigation template update, 2026-11-17"
     },
@@ -50,10 +50,10 @@
       "paired_document_type": "evidence-catalog",
       "skill": "legal-os-litigation",
       "relative_path": "assets/templates/仲裁申请书_标准模板.docx",
-      "sha256": "f8c81f20ac45866f3c81a1d4be4f0b5c8fcdafccbef5c4190eb1df1fe28bb94b",
+      "sha256": "2a7e9339a599b1bedfca953e0445fd5a305a0e3b2c867142c1fe9eab290d7e4f",
       "status": "approved",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312",
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt",
       "approval_state": "approved",
       "approval_basis": "User-authorized litigation template update, 2026-11-17"
     },
@@ -66,10 +66,10 @@
       "paired_document_type": "evidence-catalog",
       "skill": "legal-os-litigation",
       "relative_path": "assets/templates/仲裁答辩书_标准模板.docx",
-      "sha256": "701e8d84b0747cb3946b5a0245ca375dcb9d4136fb45a01671766819fef55ee5",
+      "sha256": "f0dbd8a2fd6092a186cbe0a60e8a752471a4e7e97f8343921aa75db5bdf3820b",
       "status": "approved",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312",
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt",
       "approval_state": "approved",
       "approval_basis": "User-authorized litigation template update, 2026-11-17"
     },
@@ -82,10 +82,10 @@
       "paired_document_type": "evidence-catalog",
       "skill": "legal-os-litigation",
       "relative_path": "assets/templates/劳动人事争议仲裁申请书_标准模板.docx",
-      "sha256": "206b90c765c04b16469357287ccbc0c8cce7a0c78293d65124eff7e1765c05ca",
+      "sha256": "8e9e70b868a2d16e5b86a272effac9fe82758e3160c1e349e6521d4445f1beeb",
       "status": "approved",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312",
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt",
       "approval_state": "approved",
       "approval_basis": "User-authorized litigation template update, 2026-11-17"
     },
@@ -98,10 +98,10 @@
       "paired_document_type": "evidence-catalog",
       "skill": "legal-os-litigation",
       "relative_path": "assets/templates/劳动人事争议仲裁答辩状_标准模板.docx",
-      "sha256": "9ae6de289cadafb68dfacf090baa7183ab74ee9079e6d0fe1c38813185bcc4c5",
+      "sha256": "76301be6356faa0f261af64ece1bb8ead651a262592fec6898040359e4087e1b",
       "status": "approved",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312",
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt",
       "approval_state": "approved",
       "approval_basis": "User-authorized litigation template update, 2026-11-17"
     },
@@ -126,9 +126,9 @@
       "document_type": "litigation-format-guide",
       "skill": "legal-os-litigation",
       "relative_path": "assets/templates/法律文书标准格式说明.docx",
-      "sha256": "68b1483d17250e4f8e0d07574f462efef39dbf7716dfb3a7546f208a23232e9d",
+      "sha256": "d8c116a5c2ba22f9a5b528dd006d73afc4531a7eb6e52c320d94ecdebfaccf12",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312",
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt",
       "status": "approved",
       "approval_state": "approved",
       "approval_basis": "User-authorized litigation template update, 2026-11-17"
@@ -141,9 +141,9 @@
       "document_type": "lawyer-letter",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/律师函_标准模板.docx",
-      "sha256": "c3edbd74372ca9ae39b320a4a93e9a4e2b0067d91a859e2f1792f10c92947da6",
+      "sha256": "3bef6d7ded754fa167d55624e0d59498216117c34711d54349b88b205fbd6e79",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312"
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
     {
       "id": "CORR-PAYMENT-PERFORMANCE-V1.6-CANDIDATE",
@@ -153,9 +153,9 @@
       "document_type": "payment-performance-notice",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/催款及履约通知函_标准模板.docx",
-      "sha256": "de997e070cc11075b91a0d2ad9e9d86a4b8d5e8a5df82ba9b1bd1bda16826748",
+      "sha256": "6e0b5db4eab7158078e55dee892b756a1b46c48760aa84f32080bbd79c577475",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312"
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
     {
       "id": "CORR-REPLY-V1.6-CANDIDATE",
@@ -165,9 +165,9 @@
       "document_type": "reply-letter",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/回复函_标准模板.docx",
-      "sha256": "17a09a97cf6c7fdfd1a213dc2c8a47695cab68dcc3434a1a186e079bda0cd7e4",
+      "sha256": "917088bc0332b400545ebe93da390a3185ff2dd4e02df4595ff8626812ceeffa",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312"
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
     {
       "id": "CORR-SITUATION-STATEMENT-V1.6-CANDIDATE",
@@ -177,9 +177,9 @@
       "document_type": "situation-statement",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/情况说明_标准模板.docx",
-      "sha256": "94935ffe593d28914027262691e588e1d9ede37e76dbd38578c42abbfcb67a76",
+      "sha256": "bfdd3afdcab28efcdccad77f2aa95547bf0f64bbb2278a2446d5131ad212a299",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312"
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
     {
       "id": "CORR-FORMAT-GUIDE-V1.6",
@@ -187,9 +187,9 @@
       "document_type": "correspondence-format-guide",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/正式函件标准格式说明.docx",
-      "sha256": "1d6d8dc5c8333c3ea5f88dfac36fc94c6352ef278407a738c0c00c98e58122cb",
+      "sha256": "3da4aa333eab27a9ff7c52fc588dd031dfff9defa6d4acfbad1f08fdc51eb34e",
       "priority": 100,
-      "font_profile": "heading-heiti-body-fangsong-gb2312"
+      "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
     {
       "id": "DATA-AMOUNT-NODE-WORKBOOK-V1.7",

@@ -16,8 +16,6 @@ For a claimant's initial complaint, arbitration application, payment-order appli
 
 A conditional-language match triggers `REVIEW_REQUIRED`, not automatic deletion or automatic failure. Remove unsupported or unnecessary text from the external artifact and preserve useful analysis in the correct internal artifact.
 
-Record the template resolver outcome and verify the applicable format under the Template and format rule in `SKILL.md`. For Format A, check the `未登记模板` marker and required appearance. Apply the shared Office source policy for the depth of DOCX checks. Substantive review and external authorization apply to every output.
-
 ## Advocacy-specific integrated review (A-Q1–A-Q4 and ART)
 
 When the artifact-function trigger in `legal-os-litigation/SKILL.md` selects an
@@ -91,6 +89,8 @@ review or synthetic positive/negative evaluation limits honestly.
 
 When a separate evidence catalogue is requested or required by the applicable procedure, verify that its numbering, evidence names and proof purposes match the pleading and evidence materials; the pleading itself must not contain an independent “证据和证据来源” chapter. If evidence is incomplete, label the catalogue `待补证 / 内部草稿` and keep the release state blocked or draft-only. Fail or hold for review when identity, amount, date, forum, case number, procedural posture, core evidence, cross-artifact mapping, source text, tables, numbering or required format properties conflict. Labour/personnel arbitration pleadings fail if they request arbitration costs from the other party. Keep drafting, internal review, sending, filing, and signing as separate authorization states.
 
+For template and format status, apply the Template and format rule in `SKILL.md`, record the resolver return status and check the file against it. A document generated on default format A after `TEMPLATE_UNREGISTERED` must carry the `未登记模板` marker and match default format A; a missing marker or a mismatch with default format A is a format failure. A stand-alone 此致 line must take the two-character first-line indent and the receiving court, tribunal or institution on the next line must be unindented. A file generated from a registered template follows the selected template and the shared Office source policy for DOCX check depth. Record the template approval, path and hash under the existing template controls. The `未登记模板` marker records template status only; it is not an internal pending label, does not by itself hold release, and does not waive any quality gate or release authorization.
+
 
 ## Integrated litigation review
 
@@ -103,7 +103,7 @@ Use this existing gate for all applicable litigation work, with role/stage-speci
 - Independently recompute material amounts, dates, ratios, subtotals and totals from source inputs and formulas. Record discrepancies and actual coverage.
 - Check overstatement, admissions, adverse-use wording, necessary alternative defences and mandatory disclosure. Keep internal risk/settlement calculations separate from confirmed external positions.
 - Check evidence supports the entire proposition. Allow all valuable evidence, core proof first, without a numerical cap.
-- Check the conclusions table, pleading, requested catalogue, actual evidence materials and hearing/settlement positions agree. For each revision verify propagation to every affected item, with honest pending status for unfinished updates.
+- Review the assembled pleading as a whole under R2. Check that sections work together toward the confirmed objective, any consolidation preserves necessary reasoning and protection, and any substantive change requiring confirmation has it. Check that the conclusions table, pleading, requested catalogue, actual evidence materials and hearing/settlement positions agree. For each revision verify propagation to every affected item, with honest pending status for unfinished updates.
 - Check effective versions, actual file existence and readability, delivery scope and confirmation history. Internal ledgers remain mandatory even if no files are requested.
 
 Classify findings separately as factual error, legal error, judgment disagreement or insufficient evidence. Record impact and reuse any applicable existing severity scheme. A supported difference of judgment is not automatically an error. Missing evidence requires a calibrated conclusion. Unverified items and unperformed checks cannot be called verified. Material unresolved conflicts, stale linked outputs or missing section approvals hold final assembly/release as applicable. Retain verified conclusions with their review evidence alongside findings. This review remains part of the existing quality gate and release/sign-off controls.

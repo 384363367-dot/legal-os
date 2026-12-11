@@ -33,6 +33,20 @@ def wrapper_rpr(wrapper: etree._Element) -> etree._Element | None:
     return deepcopy(rpr) if rpr is not None else None
 
 
+def can_regranularize_wrapper(wrapper: etree._Element) -> bool:
+    """Only rebuild wrappers whose content is plain text with run properties."""
+    text_tag = qn("delText") if wrapper.tag == qn("del") else qn("t")
+    runs = list(wrapper)
+    if not runs or any(run.tag != qn("r") for run in runs):
+        return False
+    for run in runs:
+        children = list(run)
+        text_nodes = [child for child in children if child.tag == text_tag]
+        if not text_nodes or any(child.tag not in {qn("rPr"), text_tag} for child in children):
+            return False
+    return True
+
+
 def make_run(text: str, rpr: etree._Element | None) -> etree._Element:
     run = etree.Element(qn("r"))
     if rpr is not None:
@@ -232,6 +246,7 @@ def main() -> None:
         document = etree.fromstring(zin.read("word/document.xml"))
         next_id = max_id(document) + 1
         pairs = 0
+        pairs_preserved_nontext = 0
         reports: list[dict[str, object]] = []
 
         for paragraph in document.xpath(".//w:p", namespaces=NS):
@@ -248,6 +263,15 @@ def main() -> None:
                 ):
                     old_text = wrapper_text(old_wrapper)
                     new_text = wrapper_text(new_wrapper)
+                    if not can_regranularize_wrapper(old_wrapper) or not can_regranularize_wrapper(new_wrapper):
+                        pairs_preserved_nontext += 1
+                        reports.append({
+                            "old": old_text,
+                            "new": new_text,
+                            "status": "preserved_pair_nontext_content",
+                        })
+                        index += 2
+                        continue
                     replacement, next_id, metrics = split_pair(
                         old_text,
                         new_text,
@@ -287,6 +311,7 @@ def main() -> None:
                 "output": str(target),
                 "author": AUTHOR,
                 "pairs_regranularized": pairs,
+                "pairs_preserved_nontext": pairs_preserved_nontext,
                 "whole_paragraph_ins_normalized": normalized_paragraphs,
                 "changes": reports,
             },
@@ -295,7 +320,7 @@ def main() -> None:
         ),
         encoding="utf-8",
     )
-    print(json.dumps({"pairs_regranularized": pairs, "whole_paragraph_ins_normalized": normalized_paragraphs, "report": args.report}, ensure_ascii=False))
+    print(json.dumps({"pairs_regranularized": pairs, "pairs_preserved_nontext": pairs_preserved_nontext, "whole_paragraph_ins_normalized": normalized_paragraphs, "report": args.report}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
