@@ -49,4 +49,4 @@
 
 仅在本仓库原有一方架构内实现通用行为，不复制第三方爬虫源码或测试。保留原有许可与 NOTICE；不包含缓存、凭据、签名参数、具体事项材料或私有配置。精确委托资源主机只用于官方 API 的资源传输，法律身份与效力仍回到官方详情核验。
 
-包校验以 `PACKAGE_MANIFEST.json` 与 `SHA256SUMS.txt` 为准；安装/升级与兼容说明见 `RELEASE_NOTES_v0.8.4.md`。
+包校验以 `PACKAGE_MANIFEST.json` 与 `SHA256SUMS.txt` 为准；安装/升级与兼容说明见 `docs/releases/v0.8.4/RELEASE_NOTES_v0.8.4.md`。

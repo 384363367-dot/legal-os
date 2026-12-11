@@ -11,8 +11,9 @@
 | `legalos.manifest.json` | 机器可读的公开包事实源 | 公开版本、发布状态、Skills、路由、模板运行时、质量门 | 面向用户的解释性长文 |
 | `README.md` | 产品首页与首次使用入口 | 产品定位、用户价值、能力、安装、示例、边界、文档导航 | 内部路径、PR/commit、审计过程、候选协调、私有 overlay |
 | `CHANGELOG.md` | 历史变化索引 | 每个版本的功能、修复、边界变化和验证摘要 | 尚未授权的发布结论、客户事实 |
-| `RELEASE_NOTES_vX.Y.Z.md` | 单个版本说明 | 版本范围、升级提醒、已知限制、公开迁移说明 | README 首页宣传文案 |
-| `TEST_REPORT_vX.Y.Z.md` | 可复核的验证记录 | 命令、结果、环境、失败与限制 | 把测试数字写成产品能力承诺 |
+| `docs/releases/vX.Y.Z/RELEASE_NOTES_vX.Y.Z.md` | 单个版本说明 | 版本范围、升级提醒、已知限制、公开迁移说明 | README 首页宣传文案 |
+| `docs/releases/vX.Y.Z/UPGRADE_REPORT_vX.Y.Z.md` | 适用时记录升级过程 | 兼容性、迁移步骤、升级验证与限制 | README 首页宣传文案 |
+| `docs/releases/vX.Y.Z/TEST_REPORT_vX.Y.Z.md` | 可复核的验证记录 | 命令、结果、环境、失败与限制 | 把测试数字写成产品能力承诺 |
 | `OPEN_SOURCE_BOUNDARY.md` | 公私边界与安全说明 | 公开包范围、禁止进入公开仓库的材料、外部动作边界 | 具体客户、内部项目路径或事项事实 |
 | `CONTRIBUTING.md` | 贡献入口 | 提交要求、公开安全、审查步骤和本规则链接 | 版本发布台账 |
 
