@@ -51,6 +51,18 @@ def resolve_template(args: argparse.Namespace) -> int:
     private_path = args.private_catalog.expanduser().resolve() if args.private_catalog else None
     private_catalog = load_json(private_path) if private_path else None
 
+    def has_registration(document_type: str) -> bool:
+        if any(item.get("document_type") == document_type for item in public_catalog.get("templates", [])):
+            return True
+        if private_catalog:
+            for item in private_catalog.get("templates", []):
+                if item.get("document_type") != document_type:
+                    continue
+                organization = item.get("organization")
+                if not organization or organization == args.organization:
+                    return True
+        return False
+
     def candidates_for(document_type: str) -> list[tuple[dict, Path, str]]:
         matches: list[tuple[dict, Path, str]] = []
         for registered in public_catalog.get("templates", []):
@@ -71,10 +83,32 @@ def resolve_template(args: argparse.Namespace) -> int:
         return matches
 
     def select_registered(document_type: str) -> tuple[dict, Path, str] | tuple[None, dict, int]:
-        matches = candidates_for(document_type)
+        try:
+            matches = candidates_for(document_type)
+        except (AttributeError, KeyError, TypeError, ValueError) as exc:
+            return None, {
+                "status": "TEMPLATE_INTEGRITY_FAIL",
+                "document_type": document_type,
+                "reason": f"invalid registered template entry: {exc}",
+            }, 3
         if not matches:
-            return None, {"status": "TEMPLATE_REQUIRED", "document_type": document_type, "reason": "no approved matching template"}, 2
-        max_priority = max(int(item[0].get("priority", 0)) for item in matches)
+            registered = has_registration(document_type)
+            reason = "matching registration exists but none is approved" if registered else "no registered matching template"
+            if not registered and args.allow_unregistered and document_type == args.document_type:
+                return None, {
+                    "status": "TEMPLATE_UNREGISTERED",
+                    "document_type": document_type,
+                    "reason": "no applicable registration",
+                }, 0
+            return None, {"status": "TEMPLATE_REQUIRED", "document_type": document_type, "reason": reason}, 2
+        try:
+            max_priority = max(int(item[0].get("priority", 0)) for item in matches)
+        except (AttributeError, TypeError, ValueError) as exc:
+            return None, {
+                "status": "TEMPLATE_INTEGRITY_FAIL",
+                "document_type": document_type,
+                "reason": f"invalid registered template priority: {exc}",
+            }, 3
         winners = [item for item in matches if int(item[0].get("priority", 0)) == max_priority]
         if len(winners) != 1:
             return None, {
@@ -136,6 +170,11 @@ def resolve_template(args: argparse.Namespace) -> int:
     selected = select_registered(args.document_type)
     if selected[0] is None:
         _, error, code = selected
+        if error.get("status") == "TEMPLATE_UNREGISTERED":
+            pair, pair_error, pair_code = paired_payload(args.document_type)
+            if pair_error:
+                return emit(pair_error, pair_code)
+            error.update(pair)
         return emit(error, code)
     entry, path, scope = selected
     actual = sha256(path)
@@ -257,6 +296,8 @@ def build_parser() -> argparse.ArgumentParser:
     resolve.add_argument("--private-catalog", type=Path)
     resolve.add_argument("--explicit-template", type=Path)
     resolve.add_argument("--explicit-id", default="EXPLICIT-USER-TEMPLATE")
+    resolve.add_argument("--allow-unregistered", action="store_true",
+                         help="return TEMPLATE_UNREGISTERED for a primary type with no applicable registration")
     resolve.add_argument("--with-evidence-catalog", action="store_true",
                          help="also resolve the evidence catalogue explicitly requested or required by the procedure")
     resolve.set_defaults(func=resolve_template)

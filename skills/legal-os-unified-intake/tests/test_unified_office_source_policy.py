@@ -20,6 +20,29 @@ class OfficeSourcePolicyTests(unittest.TestCase):
         self.assertEqual([token for token in required if token not in text], [])
         self.assertNotIn("`final`", text)
 
+    def test_docx_defaults_to_light_check_and_targeted_structure_review(self) -> None:
+        text = POLICY.read_text(encoding="utf-8")
+        required = [
+            "默认做轻量核验",
+            "可正常打开并可读",
+            "内容完整",
+            "本次要求的修改及其直接影响正确",
+            "只有用户明确要求结构或模板保真检查",
+            "例行 DOCX 核验无需全量检查 OOXML／包结构",
+        ]
+        self.assertEqual([token for token in required if token not in text], [])
+
+    def test_template_redline_conversion_and_user_selected_preview_are_preserved(self) -> None:
+        text = POLICY.read_text(encoding="utf-8")
+        required = [
+            "模板登记、批准状态、路径及 SHA-256 校验照常执行",
+            "真实修订痕迹",
+            "格式转换",
+            "转换保真校验",
+            "用户选定的本机预览或渲染方式",
+        ]
+        self.assertEqual([token for token in required if token not in text], [])
+
     def test_no_downstream_default_render_override_in_skill_entrypoints(self) -> None:
         targets = [
             "legal-os-unified-intake/SKILL.md",

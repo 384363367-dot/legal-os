@@ -7,19 +7,19 @@ description: Deterministic LegalOS template discovery, priority resolution, SHA-
 
 Resolve and verify templates before generating a formal file. Keep substantive drafting in the selected primary workflow; this Skill controls template authority and fidelity only.
 
-For DOCX and ordinary editable Excel templates, apply [the shared Office source policy](../legal-os-unified-intake/references/office-source-policy.md) before loading any document helper. Template fidelity does not by itself force rendering; visual QA follows the shared runtime-aware mode, and a formal adoptable DOCX may receive one final visual QA pass when reliable runtime capability exists.
+For DOCX and ordinary editable Excel templates, apply [the shared Office source policy](../legal-os-unified-intake/references/office-source-policy.md) before loading any document helper.
 
 ## Required workflow
 
 1. Identify one exact `document_type` from the current primary route.
 2. Read `references/template-selection-policy.md`.
-3. Resolve the template with `scripts/template_runtime.py resolve`. Supply the private overlay catalog when the controlled workspace has one; supply `--explicit-template` when the user identifies a current-task template. Resolve only requested artifacts. Add `--with-evidence-catalog` when an evidence catalogue is explicitly requested or required by the verified procedure. Legacy paired metadata does not itself require an additional artifact.
-4. Require `status=SELECTED`. Stop on `TEMPLATE_REQUIRED`, `TEMPLATE_AMBIGUOUS` or `TEMPLATE_INTEGRITY_FAIL`; do not create a substitute layout from a blank document.
-5. Copy the selected template to the matter workspace. Copy a returned evidence-catalog template only when it is part of the actual delivery scope. Preserve each source and record its template ID, scope, path and SHA-256.
+3. Resolve the template with `scripts/template_runtime.py resolve`. Supply the private overlay catalog when the controlled workspace has one; supply `--explicit-template` when the user identifies a current-task template. Resolve only requested artifacts. Add `--with-evidence-catalog` when an evidence catalogue is explicitly requested or required by the verified procedure. Legacy paired metadata does not itself require an additional artifact. Use `--allow-unregistered` only for the primary artifact when the selection policy permits the fallback.
+4. For `SELECTED`, require and record its template path and SHA-256. `TEMPLATE_UNREGISTERED` is a separate handoff to the primary workflow for its Format A and marker; it has no template path/hash. Stop on `TEMPLATE_REQUIRED`, `TEMPLATE_AMBIGUOUS` or `TEMPLATE_INTEGRITY_FAIL`.
+5. Copy a selected template to the matter workspace. Copy a returned evidence-catalog template only when it is part of the actual delivery scope. Preserve each source and record its template ID, scope, path and SHA-256.
 6. Draft with a fixed shell and flexible body. Preserve visual identity and minimum functional sections while expanding factual, legal and risk content to the depth required by the actual matter.
 7. Run the primary workflow's substantive quality gate.
-8. Run `scripts/template_runtime.py audit-docx` for DOCX output. Allow placeholders only for an explicitly labelled internal draft.
-9. For DOCX output, verify content, OOXML/structure, tracked changes and format preservation against the selected template and supplied material. Template fidelity does not authorize sending, filing, signing or publication.
+8. Follow the shared Office source policy for DOCX checks. Use `scripts/template_runtime.py audit-docx` only for a triggered fixed-shell check when its scope covers the issue. Allow placeholders only for an explicitly labelled internal draft.
+9. Template fidelity does not authorize sending, filing, signing or publication.
 
 ## Commands
 

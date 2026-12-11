@@ -7,7 +7,7 @@ description: Lean, source-locked Chinese legal matter-memory workflow for classi
 
 Use T-11 to keep matter memory useful without making it a second case file or an uncontrolled global rule store. Record the smallest traceable matter item, remove unnecessary sensitive data, and keep current materials above memory.
 
-For standard DOCX memory artifacts, apply [the shared Office source policy](../legal-os-unified-intake/references/office-source-policy.md) before loading any document helper; source inspection is primary and visual QA follows the runtime-aware mode selected by that policy.
+For standard DOCX memory artifacts, apply [the shared Office source policy](../legal-os-unified-intake/references/office-source-policy.md) before loading any document helper. Use its default light check and preview only when requested or when a concrete visual issue needs confirmation.
 
 ## Intake and classification
 
@@ -31,7 +31,7 @@ For every retained L4/L5 item, record source event, matter identity, date, scope
 6. Choose `Keep`, `Merge`, `Archive`, or `Skip`.
 7. Obtain user confirmation before changing or deleting retained matter memory when the change is material or would overwrite a previously confirmed item.
 8. Review for stale, duplicate, unsupported or over-broad content and slim it.
-9. When producing a standard DOCX matter card or dynamic-fact record, use `legal-os-template-runtime` to resolve and hash-check the registered template. Preserve the fixed shell, keep case-specific content in the private workspace, and check the resulting DOCX source structure, content and format properties.
+9. When producing a standard DOCX matter card or dynamic-fact record, use `legal-os-template-runtime` to resolve and hash-check the registered template. Preserve the fixed shell, keep case-specific content in the private workspace, and check the resulting DOCX under the shared Office source policy.
 
 ## Retrieval rules
 

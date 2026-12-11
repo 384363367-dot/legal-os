@@ -13,7 +13,7 @@ For a new or materially changed letter that asserts, varies, preserves or waives
 
 ## Office source policy
 
-For a standard legal DOCX, apply [the shared Office source policy](../legal-os-unified-intake/references/office-source-policy.md) before loading any helper. Source structure is primary; select `off`, `conditional`, or `final` under the shared runtime-aware policy. A formal adoptable DOCX may receive one final visual QA pass when reliable runtime capability exists, and an explicit user instruction not to render remains a hard stop.
+For a standard legal DOCX, apply [the shared Office source policy](../legal-os-unified-intake/references/office-source-policy.md) before loading any helper. Use its default light source check; preview only when the user asks or a specific visual issue needs confirmation. An explicit instruction not to preview remains a hard stop.
 
 ## Workflow
 
@@ -37,7 +37,7 @@ Hold the affected assertion or formal letter when sender, recipient, contract/pr
 - Treat deadline, delivery, attachment, and recipient details as substantive controls, not formatting details.
 - Do not use a template or old memory to fill a factual or legal gap.
 - Treat template wording as a minimum functional example, not a content ceiling. Add numbered subparts, risk warnings, calculations and attachments when the matter requires them.
-- Check the DOCX source for readable OOXML, complete text, numbering, tables, headers/footers, font and paragraph properties, accessibility, and preservation of unchanged content.
+- Check a routine DOCX under the shared Office source policy. Perform detailed structure checks only when requested or when a specific issue is found; retain the approved-template, content, rights, and authorization checks required by this workflow.
 - For payment or collection letters, verify the necessary fact chain `legal relationship → our performance → payment obligation formed → due → unpaid`; activate special legal modules only when the actual issue requires them.
 
 ## References

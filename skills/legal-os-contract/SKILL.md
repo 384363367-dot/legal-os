@@ -13,9 +13,9 @@ description: Legal OS合同工作台。用于中国法语境下的合同审核�
 
 ## 必须组合使用
 
-- 修改 DOCX 时检查 OOXML、文本、字体属性、段落属性、编号、表格、页眉页脚、批注和修订结构。交付前执行 [redline-quality.md](references/redline-quality.md) 的秒级源文件校验。
+- 普通 DOCX 按共享 Office 策略轻检。交付真实合同修订痕迹时，仍检查 OOXML、文本、字体与段落属性、编号、表格、页眉页脚、批注和修订结构，并执行 [redline-quality.md](references/redline-quality.md) 的秒级源文件校验。
 - 修订交付前运行本 Skill 的 `scripts/redline_quality_gate.py`；`scripts/redline_metrics.py` 只作诊断。
-- Office 源文件优先并实行条件式视觉 QA：先执行统一入口的 [office-source-policy.md](../legal-os-unified-intake/references/office-source-policy.md)。源文件结构、文字、修订和格式属性始终是主 Gate；普通和正式法律 DOCX 均不因“可直接使用”而自动渲染，仅在用户明确要求、交付物本身为视觉型文件或源文件检查发现具体版式风险时做一次定向检查。用户明确说不渲染时是硬停止。历史路径 [no-render-policy.md](references/no-render-policy.md) 仅作兼容指针。
+- Office 源文件优先：先执行统一入口的 [office-source-policy.md](../legal-os-unified-intake/references/office-source-policy.md)。普通 DOCX 仅在用户明确要求或具体版式问题需要视觉确认时预览；正式交付、模板使用或复杂元素本身不自动触发。真实合同修订仍执行本 Skill 的专项结构与红线检查；PDF、打印等视觉型交付按相应要求检查。用户明确说不预览时是硬停止。历史路径 [no-render-policy.md](references/no-render-policy.md) 仅作兼容指针。
 - 需要现行中国法时使用可核验的权威研究能力；合同事实只来自当次材料。
 - 标记为外部 Final 前，另行执行组织适用的法律质量门、签核与授权流程。
 - 审核意见中的跨章节语义去重和事项风险重要性排序，适用共享 [Legal Quality Gate](../legal-quality-gate/SKILL.md) 的相应规则；`核心/重要/一般` 不替代任务级 `R0`–`R3`。
