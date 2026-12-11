@@ -172,19 +172,48 @@ class PublicCizhiAssetTests(unittest.TestCase):
                     ppr = paragraphs[index].find("w:pPr", NS)
                     indent = ppr.find("w:ind", NS) if ppr is not None else None
                     self.assertIsNotNone(indent)
-                    self.assertEqual(indent.attrib.get(f"{{{W}}}firstLineChars"), "200")
-                    self.assertEqual(indent.attrib.get(f"{{{W}}}firstLine"), "641")
+                    # Two 16 pt characters are 640 twips. firstLineChars is absent when another editor saved the file.
+                    self.assertIn(indent.attrib.get(f"{{{W}}}firstLine"), {"640", "641"})
+                    self.assertIn(indent.attrib.get(f"{{{W}}}firstLineChars"), {None, "200"})
 
                     receiver_index = next(i for i in range(index + 1, len(texts)) if texts[i].strip())
                     self.assertRegex(texts[receiver_index], r"人民法院名称|仲裁机构名称|仲裁委员会名称")
                     receiver_ppr = paragraphs[receiver_index].find("w:pPr", NS)
                     receiver_style = receiver_ppr.find("w:pStyle", NS) if receiver_ppr is not None else None
                     self.assertIsNotNone(receiver_style)
-                    self.assertEqual(receiver_style.attrib.get(f"{{{W}}}val"), "LegalNoIndent")
+                    # Editors may renumber style IDs, so resolve the style by its display name.
+                    style_id = receiver_style.attrib.get(f"{{{W}}}val")
+                    with zipfile.ZipFile(path) as package_styles:
+                        styles = ET.fromstring(package_styles.read("word/styles.xml"))
+                    names = [style.find("w:name", NS).attrib.get(f"{{{W}}}val") for style in styles.findall("w:style", NS)
+                             if style.attrib.get(f"{{{W}}}styleId") == style_id]
+                    self.assertEqual(names, ["Legal No Indent"])
                     self.assertIsNone(receiver_ppr.find("w:ind", NS))
 
-        self.assertIn("单独成行的“此致”首行缩进两个汉字，受文机关或仲裁机构名称顶格", guide_text)
+        self.assertIn("“此致”单独成行时首行缩进两个汉字，下一行的受文法院、仲裁机构名称顶格不缩进", guide_text)
         self.assertNotIn("此致和落款不缩进", guide_text)
+        # The guide keeps the on-demand evidence-catalogue rule from R8.
+        self.assertIn("仅在用户要求或核实属于程序必需时，另行制作证据目录", guide_text)
+        self.assertNotIn("成对生成", guide_text)
+        self.assertNotIn("不得省略", guide_text)
+
+    def test_registered_pleading_assets_share_the_format_a_title_body_and_margins(self):
+        catalog = json.loads(CAT.read_text(encoding="utf-8"))
+        selected = [item for item in catalog["templates"] if item.get("skill") == "legal-os-litigation"
+                    and item.get("document_type") in PLEADING_TYPES | {"litigation-format-guide"}]
+        self.assertEqual(len(selected), 7)
+        for item in selected:
+            path = SKILLS / "legal-os-litigation" / item["relative_path"]
+            with self.subTest(asset=path.name), zipfile.ZipFile(path) as package:
+                self.assertIsNone(package.testzip())
+                document = package.read("word/document.xml").decode("utf-8")
+                self.assertEqual(item["font_profile"], "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt")
+                self.assertIn('w:eastAsia="方正小标宋简体"', document)
+                self.assertIn('w:eastAsia="仿宋_GB2312"', document)
+                margins = ET.fromstring(document.encode("utf-8")).find(".//w:pgMar", NS).attrib
+                for side in ("top", "bottom", "right"):
+                    self.assertEqual(margins[f"{{{W}}}{side}"], "1417", side)
+                self.assertEqual(margins[f"{{{W}}}left"], "1587")
 
 
 if __name__ == "__main__":

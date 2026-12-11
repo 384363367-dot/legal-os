@@ -14,8 +14,10 @@ from __future__ import annotations
 
 import sys
 import unittest
+import json
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 
 from lxml import etree
 
@@ -93,9 +95,10 @@ class MinimalRedlineWholeParagraphTests(unittest.TestCase):
         self.src = self.tmp / "mr_src.docx"
         self.red = self.tmp / "mr_red.docx"
         self.out = self.tmp / "mr_out.docx"
+        self.report = self.tmp / "mr_report.json"
 
     def tearDown(self) -> None:
-        for p in (self.src, self.red, self.out):
+        for p in (self.src, self.red, self.out, self.report):
             p.unlink(missing_ok=True)
 
     def _normalize(self, red_path: Path, body_inner: str, out_path: Path) -> int:
@@ -180,6 +183,33 @@ class MinimalRedlineWholeParagraphTests(unittest.TestCase):
         # 局部 del/ins 结构保持
         self.assertEqual(len(root.xpath(".//w:del", namespaces=NS)), 1)
         self.assertEqual(len(root.xpath(".//w:ins", namespaces=NS)), 1)
+
+    def test_pair_with_line_break_is_preserved(self) -> None:
+        body = para(
+            f'<w:del w:id="1" w:author="{AUTHOR}" w:date="2026-08-10T00:00:00Z">'
+            '<w:r><w:delText>保密义务</w:delText><w:br/><w:delText>旧文本</w:delText></w:r></w:del>'
+            f'<w:ins w:id="2" w:author="{AUTHOR}" w:date="2026-08-10T00:00:00Z">'
+            '<w:r><w:t>保密义务</w:t><w:br/><w:t>新文本</w:t></w:r></w:ins>'
+        )
+        write_docx(self.src, body)
+        original_accept = gate.story_view(self.src, "accept", AUTHOR)
+        original_reject = gate.story_view(self.src, "reject", AUTHOR)
+        with patch.object(
+            sys,
+            "argv",
+            ["minimal_redline.py", str(self.src), str(self.red), "--report", str(self.report)],
+        ):
+            mr.main()
+
+        output = load_document(self.red)
+        self.assertEqual(len(output.xpath(".//w:del//w:br", namespaces=NS)), 1)
+        self.assertEqual(len(output.xpath(".//w:ins//w:br", namespaces=NS)), 1)
+        self.assertEqual(gate.story_view(self.red, "accept", AUTHOR), original_accept)
+        self.assertEqual(gate.story_view(self.red, "reject", AUTHOR), original_reject)
+        report = json.loads(self.report.read_text(encoding="utf-8"))
+        self.assertEqual(report["pairs_regranularized"], 0)
+        self.assertEqual(report["pairs_preserved_nontext"], 1)
+        self.assertEqual(report["changes"][0]["status"], "preserved_pair_nontext_content")
 
     # 6) 不同作者的修订不会被错误接受、跳过或删除
     def test_foreign_author_revision_respected(self) -> None:
