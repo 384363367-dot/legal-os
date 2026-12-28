@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v0.8.13-blue" alt="v0.8.13 public prerelease">
+  <img src="https://img.shields.io/badge/release-v0.8.14-blue" alt="v0.8.14 public prerelease">
   <img src="https://img.shields.io/badge/Skills-15-2563eb" alt="15 Skills">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache 2.0 License"></a>
 </p>
@@ -30,9 +30,9 @@
 
 ## 当前版本
 
-**v0.8.13 公开预发布版，非稳定版。** 包含 15 个 Skills、12 条路由和 26 个标准 Office 模板。
+**v0.8.14 公开预发布版，非稳定版。** 包含 15 个 Skills、12 条路由和 26 个标准 Office 模板。
 
-更新日期为 2026-12-11（同日修订）。本版明确诉讼文书何时使用已登记模板、何时使用标准格式 A，六份诉讼模板和四份通用函件改用 A 版版式并修正「此致」缩进，收紧诉讼起草与终稿验收；合同审核默认以我方立场，并修复红线生成丢失内容的问题。常规 Word 文书只做轻量文件检查。既有代理词规则和专项质量门继续适用。
+更新日期为 2026-12-21。本版在 v0.8.13 的公开能力基础上，更新四份通用标准函件，移除首页信息表并在函件质量门中明确相应的格式 A 检查，同时保留「此致」缩进、落款和固定信头等版式要求。其他诉讼、合同、研究和交付能力沿用 v0.8.13。既有代理词规则和专项质量门继续适用。
 
 ## Legal OS 能做什么
 

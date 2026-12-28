@@ -3,20 +3,20 @@
   "schema_version": "1.2.0",
   "product": {
     "name": "Legal OS",
-    "public_version": "0.8.13",
+    "public_version": "0.8.14",
     "release_status": "released",
     "version_namespace": "public-semver"
   },
   "release": {
-    "release_id": "legalos-v0.8.13",
-    "version": "0.8.13"
+    "release_id": "legalos-v0.8.14",
+    "version": "0.8.14"
   },
   "profile": {
     "profile_id": "public-generic",
     "payload": {
       "skill_count": 15,
       "file_count": 143,
-      "tree_sha256": "502fe0c57415a7e8122979d6ae47615b0e72f944fa8fb6e393419b1c18715957"
+      "tree_sha256": "8f72146f32dfe2da628a4a51f7cb37a07bfb25ef118ab7c9e233fce7aeded10b"
     }
   },
   "authority": {

@@ -141,7 +141,7 @@
       "document_type": "lawyer-letter",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/律师函_标准模板.docx",
-      "sha256": "3bef6d7ded754fa167d55624e0d59498216117c34711d54349b88b205fbd6e79",
+      "sha256": "cefd480b6132e4f10080613498fd97d888dcb224877bf354e205130b2595805e",
       "priority": 100,
       "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
@@ -153,7 +153,7 @@
       "document_type": "payment-performance-notice",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/催款及履约通知函_标准模板.docx",
-      "sha256": "6e0b5db4eab7158078e55dee892b756a1b46c48760aa84f32080bbd79c577475",
+      "sha256": "2d6b31512c0a1f3c1ff09dfbc3739a0713224d78dd5238e57ef0bb7149bf80b9",
       "priority": 100,
       "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
@@ -165,7 +165,7 @@
       "document_type": "reply-letter",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/回复函_标准模板.docx",
-      "sha256": "917088bc0332b400545ebe93da390a3185ff2dd4e02df4595ff8626812ceeffa",
+      "sha256": "c40149f8fad444c077271a119a2661a10c754dc7ee47d1724ebdc14b59352e7f",
       "priority": 100,
       "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
@@ -177,7 +177,7 @@
       "document_type": "situation-statement",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/情况说明_标准模板.docx",
-      "sha256": "bfdd3afdcab28efcdccad77f2aa95547bf0f64bbb2278a2446d5131ad212a299",
+      "sha256": "94731151045c7c83a92f745ef65a41e84e90e0ae4ec04b020d9d7d99c5220de2",
       "priority": 100,
       "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
@@ -187,7 +187,7 @@
       "document_type": "correspondence-format-guide",
       "skill": "legal-os-correspondence",
       "relative_path": "assets/templates/正式函件标准格式说明.docx",
-      "sha256": "3da4aa333eab27a9ff7c52fc588dd031dfff9defa6d4acfbad1f08fdc51eb34e",
+      "sha256": "273c1ad711e1672a9c1009fd0d8fede456d0d8aa75b814f5483ef70a737105f7",
       "priority": 100,
       "font_profile": "title-fangzheng-xiaobiaosong-22pt-body-fangsong-gb2312-16pt"
     },
